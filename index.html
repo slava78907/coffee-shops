@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня "Coffee House" | Лучший кофе в городе</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА С НАВИГАЦИЕЙ -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Coffee House</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ГЛАВНЫЙ ЭКРАН  -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Лучший кофе в твоем городе</h1>
+                <p>У нас ты найдешь <strong>ароматный эспрессо</strong>, <em>нежный капучино</em> и авторские напитки от шеф-бариста</p>
+                <a href="#menu" class="btn">Смотреть меню</a>
+            </div>
+        </section>
+
+        <!-- МЕНЮ  -->
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2>Наше меню</h2>
+                <p class="section-subtitle">Выбери свой идеальный кофе</p>
+                
+                <ul class="menu-list">
+                    <li class="menu-item">
+                        <div class="menu-icon">☕</div>
+                        <h3>Эспрессо</h3>
+                        <p>Классический насыщенный вкус</p>
+                        <span class="price">180 ₽</span>
+                    </li>
+                    <li class="menu-item">
+                        <div class="menu-icon">🥛</div>
+                        <h3>Капучино</h3>
+                        <p>Кофе с нежной молочной пенкой</p>
+                        <span class="price">250 ₽</span>
+                    </li>
+                    <li class="menu-item">
+                        <div class="menu-icon">🍫</div>
+                        <h3>Латте с шоколадом</h3>
+                        <p>Сладкий десертный напиток</p>
+                        <span class="price">290 ₽</span>
+                    </li>
+                    <li class="menu-item">
+                        <div class="menu-icon">🧊</div>
+                        <h3>Фраппе</h3>
+                        <p>Освежающий кофе со льдом</p>
+                        <span class="price">270 ₽</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ГАЛЕРЕЯ -->
+        <section class="gallery">
+            <div class="container">
+                <h2>Наша атмосфера</h2>
+                <p class="section-subtitle">Уютные моменты в нашей кофейне</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-card">
+                        <img src="img/photo4.png" alt="Чашка кофе на столе">
+                        <div class="card-overlay">Утренний кофе</div>
+                    </div>
+                    <div class="gallery-card">
+                        <img src="img/photo5.png" alt="Бариста готовит кофе">
+                        <div class="card-overlay">Профессиональный бариста</div>
+                    </div>
+                    <div class="gallery-card">
+                        <img src="img/photo6.png" alt="Интерьер кофейни">
+                        <div class="card-overlay">Уютный интерьер</div>
+                    </div>
+                    <div class="gallery-card">
+                        <img src="img/photo7.png" alt="Десерты к кофе">
+                        <div class="card-overlay">Вкусные десерты</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О НАС -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>О нашей кофейне</h2>
+                        <p>Мы открылись в 2020 году с мечтой <strong>подарить городу настоящий кофе</strong>. Наши зерна обжарены вручную, а бариста прошли обучение в Италии.</p>
+                        <p>Каждое утро мы начинаем с тестовой варки кофе, чтобы <em>каждая чашка была идеальной</em>. Приходите — угощаем улыбкой!</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">5000+</span>
+                                <span class="stat-label">довольных гостей</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">15</span>
+                                <span class="stat-label">видов кофе</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="img/photo8.png" alt="Наша кофейня">
+                        <div class="badge">С 2020</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФОРМА ПОДПИСКИ -->
+        <section id="contact" class="feedback">
+            <div class="container">
+                <h2>Забронировать столик</h2>
+                <p class="section-subtitle">Оставьте заявку, и мы перезвоним вам за 15 минут</p>
+                
+                <form action="#" method="post" class="booking-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Номер телефона" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="2">На 2 персоны</option>
+                            <option value="4">На 4 персоны</option>
+                            <option value="6">На 6 персон</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Особые пожелания (аллергии, предпочтения)"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" onclick="showBookingMessage()">Забронировать</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>☕ Coffee House</span>
+                    <p>Лучший кофе в городе</p>
+                </div>
+                <div class="footer-hours">
+                    <h4>Часы работы</h4>
+                    <p>Пн-Пт: 8:00 - 22:00</p>
+                    <p>Сб-Вс: 9:00 - 23:00</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <a href="#">Instagram</a> | <a href="#">Telegram</a> | <a href="#">VK</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Coffee House. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+<!--всплывающее окно -->
+<script>
+    function showBookingMessage() {
+        alert('Спасибо за бронирование! Мы перезвоним вам в ближайшее время ☕');
+    }
+</script>
+</body>
+</html>
